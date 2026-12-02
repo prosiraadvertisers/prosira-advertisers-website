@@ -14,6 +14,7 @@ interface Position {
   description: string;
   highlights?: string[];
   skills?: string[];
+  kpis?: string[];
   benefits?: string[];
 }
 
@@ -178,7 +179,7 @@ export default function JobApplicationForm({
               {/* Description */}
               <div>
                 <h3 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
-                  About
+                  About the Role
                 </h3>
                 <p className="text-sm text-gray-300 leading-7">
                   {position.description}
@@ -189,7 +190,7 @@ export default function JobApplicationForm({
               {position.highlights && position.highlights.length > 0 && (
                 <div>
                   <h3 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
-                    Responsibilities
+                    Key Roles & Responsibilities
                   </h3>
                   <ul className="space-y-2.5">
                     {position.highlights.map((highlight, idx) => (
@@ -209,7 +210,7 @@ export default function JobApplicationForm({
               {position.skills && position.skills.length > 0 && (
                 <div>
                   <h3 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
-                    Skills Required
+                    Required Skills & Competencies
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {position.skills.map((skill, idx) => (
@@ -224,11 +225,30 @@ export default function JobApplicationForm({
                 </div>
               )}
 
+              {position.kpis && position.kpis.length > 0 && (
+                <div>
+                  <h3 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
+                    Key Performance Indicators (KPIs)
+                  </h3>
+                  <ul className="space-y-2.5">
+                    {position.kpis.map((kpi, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-3 text-sm text-gray-400"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 flex-shrink-0"></span>
+                        <span>{kpi}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               {/* Benefits */}
               {position.benefits && position.benefits.length > 0 && (
                 <div>
                   <h3 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
-                    What You&apos;ll Gain
+                    What We Offer
                   </h3>
                   <ul className="space-y-2">
                     {position.benefits.map((benefit, idx) => (
@@ -244,24 +264,11 @@ export default function JobApplicationForm({
                 </div>
               )}
 
-              {position.id === 4 && (
-  <div className="bg-primary/10 border border-primary/20 rounded-lg p-4">
-    <p className="text-sm font-semibold text-primary mb-2">
-      Important Note
-    </p>
-
-    <p className="text-sm text-gray-300">
-      This is a Field Sales role and requires regular client visits across Pune.
-      Candidate must have a two-wheeler and willingness to travel within Pune.
-    </p>
-  </div>
-)}
-
               {/* Qualification & Salary */}
               <div className="grid grid-cols-2 gap-4 pt-4">
                 <div className="bg-white/5 border border-primary/20 rounded-lg p-4">
                   <p className="text-xs uppercase tracking-wide text-primary font-semibold mb-2">
-                    Qualification
+                    Eligibility Criteria
                   </p>
                   <p className="text-sm text-gray-300">
                     {position.qualification}
@@ -269,7 +276,7 @@ export default function JobApplicationForm({
                 </div>
                 <div className="bg-white/5 border border-primary/20 rounded-lg p-4">
                   <p className="text-xs uppercase tracking-wide text-primary font-semibold mb-2">
-                    Compensation
+                    Salary
                   </p>
                   <p className="text-sm text-gray-300">{position.salary}</p>
                 </div>

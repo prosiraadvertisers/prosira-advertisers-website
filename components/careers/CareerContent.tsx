@@ -13,195 +13,78 @@ export default function CareerContent() {
   const positions = [
     {
       id: 1,
-
-      title: "Business Development Executive",
-
+      title: "Business Development Manager – Exhibitions & Event Operations",
       type: "Full-Time",
-
-      experience: "2+ Years Experience",
-
-      location: "Pune",
-
+      experience: "2–5 Years",
+      location: "Pune, Maharashtra",
       qualification:
-        "Graduate / MBA in Marketing, Advertising, or related field",
-
-      salary:
-        "As per industry standards + attractive incentives",
-
+        "Graduate or Diploma holder in any relevant discipline. 3–5 years of relevant industry experience. Prior experience in exhibitions, event management, stall fabrication or advertising agencies preferred. Strong communication skills in English, Hindi and Marathi. Willingness to travel for client meetings, exhibitions and event execution. Ability to work independently and manage multiple projects.",
+      salary: "As per experience and industry standards",
       description:
-        "We are a Pune-based advertising agency specializing in Media Planning and Media Buying across Radio, Newspaper Advertising, Cinema Ads, Digital Marketing, Events, Branding Solutions, and Integrated Media Campaigns.",
-
+        "Company: Prosira Adtech Pvt. Ltd. | Department: Business Development & Event Operations. About the Role: We are looking for a dynamic, result-oriented and experienced professional to drive business development, exhibition sales, client acquisition, stall fabrication coordination and end-to-end event execution. The candidate should have strong commercial understanding, excellent communication skills and practical experience in managing exhibitions, corporate events, vendors and on-ground operations.",
       highlights: [
-        "Generate new business opportunities and acquire clients for media and advertising solutions",
-        "Handle client meetings, presentations, and pitch proposals",
-        "Develop strong relationships with brands and marketing agencies",
-        "Suggest suitable media planning and advertising solutions",
-        "Coordinate with internal teams for campaign execution",
-        "Achieve monthly and quarterly sales targets",
-        "Prepare sales reports, proposals, quotations, and presentations",
-        "Explore opportunities in Radio, Print Media, Cinema Advertising & Digital Marketing",
-        "Maintain a healthy sales pipeline and lead follow-ups",
+        "Business Development & Sales — Identify and generate new business opportunities.",
+        "Acquire new corporate clients, exhibitors and business partners.",
+        "Generate leads through cold calling, networking, client meetings and follow-ups.",
+        "Prepare business proposals, quotations and commercial presentations.",
+        "Negotiate with clients and convert enquiries into confirmed business.",
+        "Achieve monthly and quarterly sales targets.",
+        "Maintain a strong sales pipeline and submit regular business reports.",
+        "Exhibition & Expo Management — Generate business for exhibitions, expos and trade shows.",
+        "Handle exhibitor acquisition and coordination.",
+        "Understand client requirements, exhibition objectives and budgets.",
+        "Coordinate customized exhibition stall solutions.",
+        "Manage exhibitor relationships from initial enquiry to project completion.",
+        "Stall Design & Fabrication — Coordinate with creative, 3D design and production teams.",
+        "Manage stall layouts, design briefs and client approvals.",
+        "Coordinate stall fabrication, branding, signage, furniture and lighting requirements.",
+        "Prepare and coordinate BOQs, costing and project budgets.",
+        "Supervise stall installation and dismantling activities.",
+        "Event Planning & Execution — Manage end-to-end execution of corporate events, exhibitions, product launches and promotional activities.",
+        "Coordinate event infrastructure, logistics, manpower and technical requirements.",
+        "Supervise on-ground teams and production activities.",
+        "Ensure timely project delivery and quality execution.",
+        "Handle last-minute operational requirements and challenges.",
+        "Vendor & Budget Management — Identify, evaluate and onboard reliable vendors.",
+        "Negotiate vendor quotations and commercial terms.",
+        "Coordinate procurement, production and logistics.",
+        "Monitor project expenses and ensure cost-effective execution.",
+        "Maintain vendor relationships and quality standards.",
+        "Client Servicing & Relationship Management — Act as the primary point of contact for assigned clients.",
+        "Understand client requirements and provide suitable business solutions.",
+        "Maintain regular communication and project updates.",
+        "Ensure client satisfaction and develop long-term business relationships.",
+        "Identify repeat business and upselling opportunities.",
       ],
-
       skills: [
-        "Strong communication and presentation skills",
-        "Good understanding of advertising and media industry",
-        "Client servicing and negotiation skills",
-        "Knowledge of digital marketing and media buying",
-        "MS Office and presentation tools",
+        "B2B Sales & Business Development",
+        "Exhibition & Expo Management",
+        "Lead Generation & Client Acquisition",
+        "Exhibition Stall Design & Fabrication Coordination",
+        "Corporate Event Management",
+        "Vendor Management & Negotiation",
+        "Budgeting, Costing & BOQ Coordination",
+        "Client Servicing",
+        "Team Management & Leadership",
+        "Excellent Communication & Presentation Skills",
+        "Problem-Solving & Decision-Making Skills",
+        "MS Office and CRM knowledge preferred",
       ],
-
+      kpis: [
+        "New Business Generation; Monthly Sales Target Achievement",
+        "Lead-to-Client Conversion Ratio; New Client Acquisition",
+        "Project Profitability; Timely Project Execution",
+        "Client Retention & Satisfaction; Vendor Cost Optimization",
+      ],
       benefits: [
-        "Attractive incentive structure",
-        "Opportunity to work with brands and corporate clients",
-        "Exposure to integrated advertising campaigns",
-        "Career growth in media & advertising industry",
+        "Professional growth opportunities.",
+        "Exposure to corporate clients and large-scale exhibitions.",
+        "Dynamic and collaborative work environment.",
+        "Opportunity to manage diverse projects.",
+        "Competitive compensation based on experience and performance.",
+        "Join Prosira Adtech Pvt. Ltd. and be a part of our growing team!",
       ],
     },
-
-    {
-      id: 2,
-
-      title: "Graphic Designer Intern",
-
-      type: "Internship (3 Months)",
-
-      experience: "Fresher",
-
-      location: "Pune",
-
-      qualification: "Diploma / Degree in Design",
-
-      salary: "Stipend as per company policy",
-
-      description:
-        "Join our creative team and work on branding, advertising campaigns, social media creatives, brochures, and digital marketing projects.",
-
-      highlights: [
-        "Design social media posts, reels covers, banners, and ad creatives",
-        "Create branding materials, brochures, flyers, and marketing collateral",
-        "Edit and optimize images for digital campaigns",
-        "Maintain brand consistency across all creatives",
-        "Collaborate with marketing and content teams",
-        "Support video editors with graphic elements and motion assets",
-        "Stay updated with latest design trends and social media formats",
-      ],
-
-      skills: [
-        "Adobe Photoshop",
-        "Adobe Illustrator",
-        "Canva",
-        "Typography & Layout Design",
-        "Social Media Creative Design",
-        "Creative Thinking & Attention to Detail",
-      ],
-
-      benefits: [
-        "Hands-on experience with real client campaigns",
-        "Exposure to branding and digital marketing projects",
-        "Portfolio-building opportunities",
-        "Opportunity for full-time role based on performance",
-      ],
-    },
-
-    {
-      id: 3,
-
-      title: "Video Editor Intern",
-
-      type: "Internship (3 Months)",
-
-      experience: "Fresher",
-
-      location: "Pune",
-
-      qualification: "Degree in Film / Media Studies",
-
-      salary: "Stipend as per company policy",
-
-      description:
-        "Work on reels, promotional videos, motion graphics, and campaign creatives for brands and digital marketing projects.",
-
-      highlights: [
-        "Edit and assemble videos for social media and ad campaigns",
-        "Create reels, shorts, promotional videos, and motion graphics",
-        "Add transitions, effects, text animations, and sound design",
-        "Collaborate with graphic designers and marketing teams",
-        "Ensure videos align with brand guidelines",
-        "Stay updated with latest editing trends and platform requirements",
-        "Manage and organize video assets efficiently",
-      ],
-
-      skills: [
-        "Adobe Premiere Pro",
-        "CapCut",
-        "Canva",
-        "Colour Correction & Grading",
-        "Sound Editing",
-        "Creative Storytelling",
-        "Time Management",
-      ],
-
-      benefits: [
-        "Hands-on experience with real client campaigns",
-        "Exposure to agency workflows and creative projects",
-        "Portfolio-building opportunities",
-        "Opportunity for full-time role based on performance",
-      ],
-    },
-    
-{
-  id: 4,
-
-  title: "Digital Sales Executive (Field Sales)",
-
-  type: "Full-Time",
-
-  experience: "1–2 Years Experience",
-
-  location: "Pune",
-
-  
-
-  qualification: "MBA (Marketing) / Any Graduate",
-
-  salary: "As per industry standards + Attractive Incentives",
-
-  description:
-    "Prosira Adtech Pvt. Ltd. is looking for a highly motivated and result-oriented Digital Sales Executive to drive business growth through client acquisition and field sales activities across Pune.",
-
-  highlights: [
-    "Identify and acquire new clients across Pune",
-    "Conduct client meetings, presentations, and business pitches",
-    "Generate leads and convert prospects into long-term clients",
-    "Promote SEO, Google Ads, Social Media Marketing, Website Development and Lead Generation services",
-    "Build and maintain strong client relationships",
-    "Achieve monthly sales and revenue targets",
-    "Coordinate with internal marketing and creative teams for project execution",
-    "Stay updated with industry trends and competitor activities",
-  ],
-
-  skills: [
-    "Digital Marketing Agency Sales",
-    "Google Ads",
-    "Social Media Marketing",
-    "SEO",
-    "Lead Generation",
-    "Website Development Services",
-    "Communication Skills",
-    "Presentation Skills",
-    "Negotiation Skills",
-    "Client Acquisition",
-  ],
-
-  benefits: [
-    "Attractive incentive structure",
-    "Work with businesses across Pune",
-    "Career growth in digital marketing & advertising",
-    "Direct client interaction and field exposure",
-    "Opportunity to work with a growing agency",
-  ],
-}
   ];
 
   const handleApplyClick = (position: typeof positions[0]) => {
