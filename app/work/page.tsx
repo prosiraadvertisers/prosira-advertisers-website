@@ -6,14 +6,14 @@
   import { ArrowRight } from "lucide-react";
 
   const services = [
-    {
-      id: 1,
-      title: "Services",
-      description:
-        "Traditional & media advertising solutions including radio, print, outdoor & branding.",
-      image: "/images/ad1.jpeg",
-      href: "/services",
-    },
+    // {
+    //   id: 1,
+    //   title: "Services",
+    //   description:
+    //     "Traditional & media advertising solutions including radio, print, outdoor & branding.",
+    //   image: "/images/ad1.jpeg",
+    //   href: "/services",
+    // },
     {
       id: 2,
       title: "Digital",

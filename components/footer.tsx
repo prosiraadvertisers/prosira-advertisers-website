@@ -13,14 +13,14 @@ import { Input } from "@/components/ui/input";
 
 const footerLinks = {
   services: [
-    { name: "Traditional Media", href: "/advertising-services" },
+    // { name: "Traditional Media", href: "/advertising-services" },
     { name: "Digital Marketing", href: "/digital-marketing" },
     { name: "Event & Expo", href: "/events-expo" },
-    { name: "Services Portfolio", href: "/services" },
+    // { name: "Services Portfolio", href: "/services" },
     { name: "Digital Portfolio", href: "/digital" },
     { name: "Event Portfolio", href: "/event-expo" },
     { name: "AI SEO", href: "/ai-seo-services" },
-  { name: "Download Portfolio", href: "/portfolio/prosira-adtech-company-profile.pdf", download: true },
+  // { name: "Download Portfolio", href: "/portfolio/prosira-adtech-company-profile.pdf", download: true },
   ],
   company: [
     { name: "About Us", href: "/about-prosira-adtech" },
@@ -143,7 +143,7 @@ export function Footer() {
             <ul className="space-y-4">
               {footerLinks.services.map((item) => (
                 <li key={item.name}>
-                  {item.download ? (
+                  {/* {item.download ? (
   <a
     href={item.href}
     download
@@ -158,7 +158,14 @@ export function Footer() {
   >
     {item.name}
   </Link>
-)}
+)} */}
+
+<Link
+  href={item.href}
+  className="text-sm text-muted-foreground hover:text-yellow-500 hover:underline underline-offset-4 transition-all duration-300 cursor-pointer"
+>
+  {item.name}
+</Link>
                 </li>
               ))}
             </ul>
