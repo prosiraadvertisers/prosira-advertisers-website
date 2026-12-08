@@ -68,15 +68,17 @@ const teamMembers = [
       "Vinay manages video production and post-production for brand campaigns, social media ads, corporate films, and promotional content. His storytelling approach combined with modern editing techniques ensures impactful visual communication that drives audience engagement and conversions.",
     linkedin: "https://www.linkedin.com/in/vinay-mali",
   },
-  {
-    name: "Vatan Waikar",
-    role: "Full Stack Developer",
-    image: "/team/vatan.png",
-    bio: "Full-stack developer building scalable, SEO-optimized, and performance-focused web solutions.",
-    expandedBio:
-      "Vatan develops modern, responsive, and conversion-optimized websites using Next.js and advanced frontend technologies. He ensures technical SEO implementation, GA4 integration, performance optimization, and scalable architecture for digital campaigns. His work enables brands to convert traffic into measurable business results.",
-    linkedin: "https://www.linkedin.com/in/vatanwaikar/",
-  },
+  
+{
+  name: "Vatan Waikar",
+  role: "Software Developer",
+  image: "/team/vatan.png",
+  bio: "Software Developer specializing in building scalable applications, robust backend systems, and modern web solutions.",
+  expandedBio:
+    "Vatan is a Software Developer focused on designing and developing scalable, secure, and high-performance software applications. He works with Java, Spring Boot, React, Next.js, and SQL to build RESTful APIs, backend services, and responsive user interfaces. His expertise includes database management, API integration, authentication, role-based access control, and application architecture. He is passionate about writing clean, maintainable code and developing reliable software solutions that solve real-world business challenges.",
+  linkedin: "https://www.linkedin.com/in/vatanwaikar/"
+},
+
   
   {
     name: "Shourya Shinde",
